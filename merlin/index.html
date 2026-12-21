@@ -87,6 +87,10 @@ section{padding-block:52px}
 .step p{color:var(--muted);font-size:15px}
 
 .note{color:var(--muted);font-size:14px;margin-top:16px}
+.promo-keep{display:flex;gap:16px;align-items:flex-start;margin-top:16px;border:1px solid var(--acc)}
+.promo-keep .ic{font-size:28px}
+.promo-keep h3{margin:0 0 6px}
+.promo-keep p{color:var(--muted);font-size:15px;margin:0}
 .cta{text-align:center;display:grid;gap:18px;justify-items:center}
 
 footer{border-top:1px solid var(--line);padding-block:26px;color:var(--muted);font-size:13px}
@@ -153,6 +157,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <div class="panel card"><span class="ic">🏪</span><h3>Loja</h3><p>Fecha a loja por um tempo, reabre, muda o horário de funcionamento e o tempo de preparo.</p></div>
       <div class="panel card"><span class="ic">🕒</span><h3>Horário de produtos</h3><p>Café da manhã só até as 11h? Almoço só nos dias de semana? É só pedir.</p></div>
       <div class="panel card"><span class="ic">🔢</span><h3>Código PDV</h3><p>Coloca e corrige o código do PDV nos produtos e complementos, sem inventar código.</p></div>
+    </div>
+    <div class="panel promo-keep">
+      <span class="ic">🏷️</span>
+      <div><h3>Muda o preço sem apagar suas promoções</h3>
+      <p>No Portal do Parceiro, mudar o preço de um produto tira as promoções dele. Pelo Merlin, o preço muda e as promoções que já estão ativas continuam valendo.</p></div>
     </div>
     <p class="note">O recebimento de pedidos continua no Gestor de Pedidos ou no PDV do restaurante.</p>
   </div>
