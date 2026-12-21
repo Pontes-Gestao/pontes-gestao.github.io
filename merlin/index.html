@@ -69,6 +69,14 @@ section{padding-block:52px}
 .hero-art img{width:min(340px,80%);border-radius:28px;filter:drop-shadow(0 0 40px rgba(192,75,255,.55));animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px)}}
 @media (max-width:860px){.hero{grid-template-columns:1fr}.hero-art{order:-1}.hero-art img{width:180px}}
+.hero-art video{width:min(320px,100%);aspect-ratio:9/16;border-radius:26px;border:2px solid var(--acc);box-shadow:0 0 50px rgba(192,75,255,.45);background:#000}
+@media (max-width:860px){.hero-art{order:0}.hero-art video{width:min(300px,86%)}}
+.planos{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.plano{display:grid;gap:10px;align-content:start}
+.plano .preco{font-family:var(--display);font-size:30px;font-weight:800;color:var(--acc-hi)}
+.plano .preco small{font-size:14px;color:var(--muted);font-weight:500}
+.plano ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;line-height:1.6}
+.plano.hl{border:1px solid var(--acc)}
 
 .chat{display:grid;gap:10px;font-size:15px}
 .msg{padding:10px 14px;border-radius:14px;max-width:88%}
@@ -120,15 +128,15 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="hero">
     <div class="hero-copy">
       <span class="eyebrow">Merlin · assistente com IA para iFood</span>
-      <h1>Fale com o Merlin e ele cuida da sua loja no <em>iFood</em></h1>
-      <p class="lead">Mudar preço, pausar produto, trocar foto, criar complemento, fechar a loja por um tempo: é só falar ou escrever. O Merlin faz no iFood por você, sem abrir o Portal do Parceiro.</p>
+      <h1>Produto acabou, cozinha lotou? <em>Fale com o Merlin</em> e ele resolve no iFood</h1>
+      <p class="lead">Pausar o que acabou, reajustar preços, fechar a loja na correria e entender quanto o iFood vai te pagar: é só falar ou escrever. O Merlin faz em segundos, em todas as suas lojas, sem você abrir o Portal do Parceiro.</p>
       <div class="btns">
         <a class="btn primary" href="https://app.gestaopontes.com/#teste">Testar grátis por 7 dias</a>
         <a class="btn ghost" href="#como-funciona">Ver como funciona</a>
       </div>
-      <div class="proof"><span>Sem cartão no teste</span><span>Funciona no celular e no computador</span><span>Por voz ou texto</span><span>Você confirma antes de cada mudança</span></div>
+      <div class="proof"><span>Integração homologada pelo iFood</span><span>Sem cartão no teste</span><span>Funciona no celular e no computador</span><span>Por voz ou texto</span><span>Você confirma antes de cada mudança</span></div>
     </div>
-    <div class="hero-art"><img src="merlin-logo.png" alt="Logo do Merlin: chapéu de mago com garfo"></div>
+    <div class="hero-art"><video src="demo.mp4" poster="demo-poster.jpg" controls muted playsinline preload="metadata" aria-label="Vídeo de 1 minuto mostrando o Merlin funcionando"></video></div>
   </div>
 </div>
 
@@ -156,6 +164,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <div class="panel card"><span class="ic">⏸️</span><h3>Pausas</h3><p>Pausa produtos que acabaram. Mande uma foto da geladeira e ele confere o que falta.</p></div>
       <div class="panel card"><span class="ic">🏪</span><h3>Loja</h3><p>Fecha a loja por um tempo, reabre, muda o horário de funcionamento e o tempo de preparo.</p></div>
       <div class="panel card"><span class="ic">🕒</span><h3>Horário de produtos</h3><p>Café da manhã só até as 11h? Almoço só nos dias de semana? É só pedir.</p></div>
+      <div class="panel card"><span class="ic">💰</span><h3>Vendas e repasse</h3><p>Quanto você vendeu, quanto o iFood vai pagar e por quê, explicado em português, sem planilha.</p></div>
+      <div class="panel card"><span class="ic">🏬</span><h3>Várias lojas</h3><p>Tem mais de uma loja? Escolha "Todas as lojas" e faça a mesma mudança em todas com um pedido só.</p></div>
       <div class="panel card"><span class="ic">🔢</span><h3>Código PDV</h3><p>Coloca e corrige o código do PDV nos produtos e complementos, sem inventar código.</p></div>
     </div>
     <div class="panel promo-keep">
@@ -171,10 +181,25 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="wrap">
     <div class="sec-head"><h2>Comece em 3 passos</h2></div>
     <div class="steps">
-      <div class="panel step"><h3>Assine</h3><p>Fale com a Pontes e escolha o plano da sua loja.</p></div>
+      <div class="panel step"><h3>Crie sua conta grátis</h3><p>7 dias de teste, sem cartão. Leva 1 minuto.</p></div>
       <div class="panel step"><h3>Vincule sua loja</h3><p>Autorize o Merlin no Portal do Parceiro do iFood com um código. Leva 2 minutos.</p></div>
       <div class="panel step"><h3>Fale com o Merlin</h3><p>Pelo celular ou computador, por voz ou texto. Ele faz no iFood por você.</p></div>
     </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Planos</h2><p class="lead">Comece com 7 dias grátis. Depois, escolha o plano. Sem fidelidade.</p></div>
+    <div class="planos">
+      <div class="panel plano"><h3>Básico</h3><div class="preco">R$ 89,90 <small>/mês</small></div>
+        <ul><li>1 loja do iFood</li><li>100 mensagens por mês</li><li>Todas as funções</li></ul></div>
+      <div class="panel plano hl"><h3>Profissional</h3><div class="preco">R$ 229 <small>/mês</small></div>
+        <ul><li>Até 3 lojas do iFood</li><li>300 mensagens por mês</li><li>Mudanças em todas as lojas de uma vez</li></ul></div>
+      <div class="panel plano"><h3>Redes</h3><div class="preco">Sob consulta</div>
+        <ul><li>Mais de 3 lojas</li><li>Plano sob medida</li><li>Fale com a Pontes no WhatsApp</li></ul></div>
+    </div>
+    <p class="note">Pagamento por Pix, boleto ou cartão. Precisa de mais mensagens no mês? Pacote extra de 100 por R$ 39,90.</p>
   </div>
 </section>
 
