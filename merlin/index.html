@@ -99,6 +99,12 @@ section{padding-block:52px}
 .promo-keep .ic{font-size:28px}
 .promo-keep h3{margin:0 0 6px}
 .promo-keep p{color:var(--muted);font-size:15px;margin:0}
+.depo{display:grid;gap:14px;border:1px solid var(--acc);max-width:760px;margin:0 auto}
+.depo blockquote{margin:0;font-size:20px;line-height:1.5}
+.depo blockquote::before{content:"“";color:var(--acc-hi);font-size:44px;line-height:0;vertical-align:-14px;margin-right:4px}
+.depo .quem{color:var(--muted);font-size:15px}
+.depo .quem b{color:inherit}
+.depo audio{width:100%}
 .cta{text-align:center;display:grid;gap:18px;justify-items:center}
 
 footer{border-top:1px solid var(--line);padding-block:26px;color:var(--muted);font-size:13px}
@@ -151,6 +157,17 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <div class="msg ai">Confirma? Pausar "X-Bacon" e aumentar 10% em 8 lanches (ex.: X-Tudo de R$ 32,00 para R$ 35,20).</div>
       <div class="msg me">Pode fazer</div>
       <div class="msg ok">Pronto! X-Bacon pausado e 8 preços atualizados no iFood.</div>
+    </div>
+  </div>
+</section>
+
+<section id="depoimento">
+  <div class="wrap">
+    <div class="sec-head"><h2>Quem usa aprova</h2></div>
+    <div class="panel depo">
+      <blockquote>Eu tinha vários problemas para ficar pausando, despausando, criando produto, deletando produto do iFood. Hoje ele resolve tudo, faz tudo para mim. O aplicativo é sensacional, sem palavras: mudou o meu dia a dia.</blockquote>
+      <div class="quem"><b>Clécio</b> · dono de 3 lojas no iFood (O Barracão e Marmitas de Minas)</div>
+      <audio src="depoimento-clecio.mp3" controls preload="none" aria-label="Áudio do depoimento do Clécio"></audio>
     </div>
   </div>
 </section>
